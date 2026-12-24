@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Manager 26",
+  "description": "Premium Cricket Management Simulator with Real-time Analysis, Advanced Stats Engine, and PWA Support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
